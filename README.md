@@ -51,4 +51,4 @@ Before AI I spent 15 years on iOS, on apps with millions of users at Yahoo, Good
 
 #### Contact
 
-[LinkedIn](https://linkedin.com/in/anton-rogaczewski) · anton.rogachevskyi@gmail.com
+anton.rogachevskyi@gmail.com
