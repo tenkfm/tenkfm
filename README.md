@@ -18,6 +18,7 @@ Before AI I spent 15 years on iOS, on apps with millions of users at Yahoo, Good
 |---|---|---|
 | [karamazov-rag](https://github.com/tenkfm/karamazov-rag) | RAG over *The Brothers Karamazov* with retrieval and generation evals: recall@5 of 0.97, MRR@10 of 0.86 | Python, pgvector, Voyage AI, Claude |
 | [dreamer-ios](https://github.com/tenkfm/dreamer-ios) | AI dream interpretation app for iPhone, built end to end with AI agents ([dreamerapp.io](https://dreamerapp.io)) | Swift, SwiftUI, StoreKit 2 |
+| [dreamer-platform](https://github.com/tenkfm/dreamer-platform) | Backend, web app and site for the dream app: LLM interpretation with provider fallback, retrieval over research findings with citations, evals, AI cost tracking, image, video and voice generation in background workers | TypeScript, NestJS, PostgreSQL, Redis, BullMQ, Gemini, ElevenLabs, Docker |
 | [Marvel-Characters-App](https://github.com/tenkfm/Marvel-Characters-App) | iOS code challenge | Swift |
 
 #### Experience
